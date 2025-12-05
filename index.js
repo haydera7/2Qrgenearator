@@ -34,7 +34,7 @@ function isEmptyInput(){
 }
 
 function generateQRCode() {
-    qrContainer.innerHTML = "";
+    qrContainer.innerHTML = ""; // clear old QR
     new QRCode(qrContainer, {
         text:qrText.value,
         height:size,
